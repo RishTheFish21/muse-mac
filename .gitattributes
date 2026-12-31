@@ -1,0 +1,6 @@
+*.musepatch binary
+*.png binary
+*.py text eol=lf
+*.swift text eol=lf
+muse-mac text eol=lf
+contribute text eol=lf
